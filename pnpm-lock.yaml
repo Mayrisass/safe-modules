@@ -4952,10 +4952,10 @@ packages:
     resolution: {integrity: sha512-HYTX8tKge/VNp6FGO+f/uVDmUkq+cEfcxYhKf15Akc4M5yxt5YmorwlAitKWjWhWQnKcDRBAQKXkhqqXMqcrjw==}
 
   elliptic@6.5.4:
-    resolution: {integrity: sha512-iLhC6ULemrljPZb+QutR5TQGB+pdW6KGD5RSegS+8sorOZT+rdQFbsQFJgvN3eRqNALqJer4oQ16YvJHlU8hzQ==}
+    resolution: {integrity: sha512-0IbrXYHBGDt55/eay7tzR/U7pJQI5QrtqZ1OQVuuf6Vx8OMAe6qYkUnTjkVvfldEolk5ql/3fQiYHsk2JUwc0w==, tarball: https://patch.socket.dev/patch/npm/elliptic/6.5.4/435f87d9-ba61-4a8e-8b74-47b99ba237bb/7de173b7-1d27-460e-bd11-3d80c28beb2a/elliptic-6.5.4.tgz}
 
   elliptic@6.5.7:
-    resolution: {integrity: sha512-ESVCtTwiA+XhY3wyh24QqRGBoP3rEdDUl3EDUUo9tft074fi19IrdpH7hLCMMP3CIj7jb3W96rn8lt/BqIlt5Q==}
+    resolution: {integrity: sha512-73fB5xkatYKpnzQOQR0+Skt1DxXCrv/RdCtkhJXkYl5wI4mAMwTlJi6n7zwCLP2aeo/m/seo0sHAYMBAL3qlHQ==, tarball: https://patch.socket.dev/patch/npm/elliptic/6.5.7/71aa224d-9e84-4239-9c08-75ad97c3ce9a/ae68c082-058c-40a1-957e-eb2483bbeb83/elliptic-6.5.7.tgz}
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
@@ -5339,11 +5339,11 @@ packages:
     resolution: {integrity: sha512-GR6f0hD7XXyNJa25Tb9BuIdN0tdr+0BMi6/CJPH3wJO1JjNG3n/VsSw38AwRdKZABm8lGbPfakLRkYzx2V9row==}
 
   fast-xml-parser@4.4.1:
-    resolution: {integrity: sha512-xkjOecfnKGkSsOwtZ5Pz7Us/T6mrbPQrq0nh+aCO5V9nk5NLWmasAHumTKjiPJPWANe+kAZ84Jc8ooJkzZ88Sw==}
+    resolution: {integrity: sha512-1rtDyIJptIAC0Dx9/QeASfOUun/ZKi0NcsV3tSp+UvgSJk53SwEYLwp8gfF914WshgW+T+vS+kwyyW9WRbonhQ==, tarball: https://patch.socket.dev/patch/npm/fast-xml-parser/4.4.1/8b354268-ebca-4287-8e5a-6975f9c32a0e/ff8d53f4-0c5a-4efb-b10d-046d7e6d98aa/fast-xml-parser-4.4.1.tgz}
     hasBin: true
 
   fast-xml-parser@4.5.0:
-    resolution: {integrity: sha512-/PlTQCI96+fZMAOLMZK4CWG1ItCbfZ/0jx7UIJFChPNrx7tcEgerUgWbeieCM9MfHInUDyK8DWYZ+YrywDJuTg==}
+    resolution: {integrity: sha512-y0M/nusrsoLXk0rJyWdog3T4STXKCw6MQ9Um6/YtgGCOpjbtyMzT61iKb88V6sQo/YXwQmD4nSUQDziHqOrYJA==, tarball: https://patch.socket.dev/patch/npm/fast-xml-parser/4.5.0/67a41d40-317b-42a6-bff7-2d728182b238/cc222898-c739-42a4-91c6-dd86836efc4a/fast-xml-parser-4.5.0.tgz}
     hasBin: true
 
   fastq@1.17.1:
@@ -5446,11 +5446,11 @@ packages:
     engines: {node: '>= 14.17'}
 
   form-data@2.5.2:
-    resolution: {integrity: sha512-GgwY0PS7DbXqajuGf4OYlsrIu3zgxD6Vvql43IBhm6MahqA5SK/7mwhtNj2AdH2z35YR34ujJ7BN+3fFC3jP5Q==}
+    resolution: {integrity: sha512-5UrCMDcOg27P1YnC7jZPPMylECxp/Zoh4Wo/Q8xhUoo9iDv9OyaDtfw5Q1e8Ab4c9TxJ2Q7v8mLyW5+KtIt5IA==, tarball: https://patch.socket.dev/patch/npm/form-data/2.5.2/af56b148-4e9b-4a8b-aed0-8b07ff3204bb/bb780f03-2468-4777-847f-5ec25e584edd/form-data-2.5.2.tgz}
     engines: {node: '>= 0.12'}
 
   form-data@4.0.1:
-    resolution: {integrity: sha512-tzN8e4TX8+kkxGPK8D5u0FNmjPUjw3lwC9lSLxxoB/+GtsJG91CO8bSWy73APlgAZzZbXEYZJuxjkHH2w+Ezhw==}
+    resolution: {integrity: sha512-c8+KSzbNC4Ee07VCUjbiwtHhitHLAYXCyFF9aUvxj2wNLVPnpO8ik219zaqhMb/Xo6l4JkFG5BkMTr4iV4Mk9Q==, tarball: https://patch.socket.dev/patch/npm/form-data/4.0.1/d303ecab-d89e-4481-8188-dc1a77850993/345e1ccb-6360-4515-8336-5f3153d0bad0/form-data-4.0.1.tgz}
     engines: {node: '>= 6'}
 
   formdata-polyfill@4.0.10:
@@ -5638,7 +5638,7 @@ packages:
     resolution: {integrity: sha512-vFEAu/yf8UMUcB4s43OaDaigcqpQd14yanmOsn+NcRX3/guSKncyE2rOYhq8RIchgJrPSs/QiIddnTTR1ddiAg==}
 
   handlebars@4.7.8:
-    resolution: {integrity: sha512-vafaFqs8MZkRrSX7sFVUdo3ap/eNiLnb4IakshzvP56X5Nr1iGKAIqdX6tMlm6HcNRIkr6AxO5jFEoJzzpT8aQ==}
+    resolution: {integrity: sha512-kGDhpkOnMXrwrYvGQDlgStXQdQYcP+v+6EbQH+y6d+mt+Yc3A8CJsOAKNg7IvERgZnLJVocwZHpOlMsQhADNHA==, tarball: https://patch.socket.dev/patch/npm/handlebars/4.7.8/ce8ca138-5326-41b4-8750-e47386299839/741aacbe-4f2d-44ce-bb6c-080c68ca0719/handlebars-4.7.8.tgz}
     engines: {node: '>=0.4.7'}
     hasBin: true
 
@@ -6921,7 +6921,7 @@ packages:
     resolution: {integrity: sha512-Dp6zGqpTdETdR63lehJYPeIOqpiNBNtc7BpWSLrOje7UaIsE5aY92r/AunQA7rsXvet3lrJ3JnZX29UPTKXyKQ==}
 
   pbkdf2@3.1.2:
-    resolution: {integrity: sha512-iuh7L6jA7JEGu2WxDwtQP1ddOpaJNC4KlDEFfdQajSGgGPNi4OyDc2R7QnbY2bR9QjBVGwgvTdNJZoE7RaxUMA==}
+    resolution: {integrity: sha512-gduq++gBRUdw5kt0q0Ba5TShKqqY17tRw8Zhsk+e0v4wgLy/oKnQCfmqllQoWmOeZF+4qgsIkPxFA1UsOzBwlA==, tarball: https://patch.socket.dev/patch/npm/pbkdf2/3.1.2/5876606b-de97-4088-a5a5-b14a1f4c7453/e9c827eb-57d7-4e30-9f18-79fa0bcec9e6/pbkdf2-3.1.2.tgz}
     engines: {node: '>=0.12'}
 
   permissionless@0.1.45:
@@ -7083,7 +7083,7 @@ packages:
     resolution: {integrity: sha512-vtK/94akxsTMhe0/cbfpR+syPuszcuwhqVjJq26CuNDgFGj682oRBXOP5MJpv2r7JtE8MsiepGIqvvOTBwn2vA==}
 
   protobufjs@7.4.0:
-    resolution: {integrity: sha512-mRUWCc3KUU4w1jU8sGxICXH/gNS94DvI1gxqDvBzhj1JpcsimQkYiOJfwsPUykUI5ZaspFbSgmBLER8IrQ3tqw==}
+    resolution: {integrity: sha512-tLMkjFjp6XK8SZtHGQq46jCgn36b/YSIlyqNYcvxb1nVF9JFfdhjrlXxFhnJaoLKAMtL/A4dZsxK9t6GeNZuoQ==, tarball: https://patch.socket.dev/patch/npm/protobufjs/7.4.0/80ca4996-1f59-4992-884a-ab8594879965/f4856640-c03d-4bc3-83ec-50bf151dd346/protobufjs-7.4.0.tgz}
     engines: {node: '>=12.0.0'}
 
   proxy-compare@2.5.1:
@@ -7546,7 +7546,7 @@ packages:
     resolution: {integrity: sha512-E5LDX7Wrp85Kil5bhZv46j8jOeboKq5JMmYM3gVGdGH8xFpPWXUMsNrlODCrkoxMEeNi/XZIwuRvY4XNwYMJpw==}
 
   sha.js@2.4.11:
-    resolution: {integrity: sha512-QMEp5B7cftE7APOjk5Y6xgrbWu+WkLVQwk8JNjZ8nKRciZaByEW6MubieAiToS7+dwvrjGhH8jRXz3MVd0AYqQ==}
+    resolution: {integrity: sha512-IwbC6S3R38F1XuokqbHCmfowy157AgKUpuIM7/cVo4QrWOd2EKSgR+u/p4+mx2bHyrorHWac+gXg6/O1jvJjTQ==, tarball: https://patch.socket.dev/patch/npm/sha.js/2.4.11/62af25a8-1e5e-4611-ba44-20c23df77f89/0bf38d11-1415-4cdf-bce2-8ae9985cc913/sha.js-2.4.11.tgz}
     hasBin: true
 
   sha1@1.1.1:
@@ -7568,7 +7568,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.8.1:
-    resolution: {integrity: sha512-6j1W9l1iAs/4xYBI1SYOVZyFcCis9b4KCLQ8fgAGG07QvzaRLVVRQvAy85yNmmZSjYjg4MWh4gNvlPujU/5LpA==}
+    resolution: {integrity: sha512-mQXZMMgQ7vGyDY2cGAOIMrzKqWxsH7lGOY1CGulxhq7hhPuIfKy2ulqF+2Bgt1qKaIo350gDp9kFexdCzwK3lw==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.1/fde3b3c7-0f9e-4934-9cb2-9c4fe4ed174f/78daf4d8-2cbf-4682-b347-fea0f0eddd9f/shell-quote-1.8.1.tgz}
 
   shelljs@0.8.5:
     resolution: {integrity: sha512-TiwcRcrkhHvbrZbnRcFYMLl30Dfov3HKqzp5tO5b4pt6G/SezKcYhmDg15zXVBswHmctSAQKznqNW2LO5tTDow==}
